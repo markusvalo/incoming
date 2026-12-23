@@ -2,6 +2,12 @@
 
 Päivitetty 23.12.2026. Tämä tiedosto kertoo aina yhden tehtävän. Tilaajan puolella tehtävä vaihdetaan, kun edellinen erä on arvioitu.
 
+## Työkalut
+
+Tehtävän voi tehdä gitillä (Vibe Code) tai GitHub-liittimellä (ajastettu Work-tehtävä). Jos käytössä on liitin, tee samat asiat sen toiminnoilla: listaa haarat, lue tiedosto annetusta haarasta, luo haara, tallenna tiedostot ja avaa PR. Tarvitset myös Kansallisarkiston liittimen (`tuomiokirjat_search`, `tuomiokirjat_get_page`).
+
+Jos et pysty luomaan haaraa tai avaamaan PR:ää, tai jos Kansallisarkiston liitin puuttuu, lopeta ennen hakuja ja kerro, mikä toiminto puuttuu. Älä palauta kortteja vastauksessa.
+
 ## Tarkista ensin
 
 Aja `git fetch origin` ja `git branch -r`. Katso jokaisesta haarasta, onko siinä kansio `vuosaari-p3/`:
