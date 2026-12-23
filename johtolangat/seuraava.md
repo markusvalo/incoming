@@ -41,7 +41,7 @@ Jos kansio on jo jossakin haarassa, tehtävä on tehty tai kesken. Älä tee sit
 
 ## Sivut
 
-Kaikki sivut ovat Kansallisarkiston tuomiokirjoja. Yksikään ei ole liitteessä A.
+Kaikki sivut ovat Kansallisarkiston tuomiokirjoja. Yksikään ei ole liitteessä A. Numero 13 puuttuu tarkoituksella.
 
 | Nro | Vuosi ja sivu | page_id | fileId | Mitä etsiä |
 |---|---|---|---|---|
@@ -57,13 +57,12 @@ Kaikki sivut ovat Kansallisarkiston tuomiokirjoja. Yksikään ei ole liitteessä
 | 10 | 1730 s. 255 | `O5HGIZcBCao99UPK66S_` | 6810034395 | Forsius valitaan kihlakunnan edustajaksi |
 | 11 | 1731–1740 s. 438 | `uJn8IZcBCao99UPK_d79` | 6042597545 | Nordsiön rustholli, Carsten Backman ja lanko Johan Forsius, kiinnitys tai huudatus |
 | 12 | 1738 s. 796–798 | `0ZTYIZcBCao99UPK32Xf` | 6401986384 | Armfeldt ja Forsius, varsa ja yhteinen saari; jatkosivut `y5TYIZcBCao99UPK2WTR` ja `s5TYIZcBCao99UPK8mi8` |
-| 13 | 1739 s. 726–727 | `EnrNIJcBCao99UPK_i6j` | 6810261001 | Forsius ja kauppias, velka; jatkosivu `ZHrNIJcBCao99UPK8yyP` |
 | 14 | 1748 s. 296–297 | `nYU8IZcBCao99UPKxlAC` | 6402130770 | Johan Forsiuksen perilliset ja hevosvelka; jatkosivu `MoU8IZcBCao99UPKw1BQ` |
 | 15 | 1753 s. 121 | `tY6xIZcBCao99UPKg2nR` | 6809976574 | Henrick Forsius, Mårten Sigfridsson ja Hans Henricksson, Nord- |
 | 16 | 1755 s. 139 (Helsinki) | `4XjCIJcBCao99UPKkYGf` | 5930407034 | todistaja on palvellut rusthollari Forsiuksella |
 | 17 | 1760–1776 s. 144 | `HodOIZcBCao99UPKU_E2` | 6042092526 | Henric Carsten Forsiuksen lasten holhous |
 | 18 | 1696 s. 56 | `gYD2IJcBCao99UPKBgCZ` | 6809819028 | kappalainen Backman ja paloviina |
 | 19 | 1701 s. 213 | `142oIZcBCao99UPK-CKI` | 6401572841 | hakemistosivu: Gabriel Backman ja Erich Hendersson; pöytäkirja voi olla jo liitteessä A |
-| 20 | 1706 s. 320 | `-ZPTIZcBCao99UPKBoCi` | 6809856603 | hakemistosivu: kappalainen Backmanin paloapu; etsi pöytäkirja |
+| 20 | 1706 s. 320 | `-ZPTIZcBCao99UPKBoCi` | 6809856603 | hakemistosivu: kappalainen Backmanin paloapu; etsi pöytäkirja (vertaa hakemistosivuun 1707 s. 384, page_id `7ZLOIZcBCao99UPKTMaF`) |
 
 Jos kiintiö uhkaa loppua, tallenna valmiit kortit ja loki ja avaa PR niistä.
