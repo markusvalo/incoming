@@ -1,4 +1,4 @@
-# Seuraava tehtävä: P4b (P4:n avaamattomat sivut)
+# Seuraava tehtävä: P6 (paikannimet ja naapurit)
 
 Päivitetty 23.12.2026. Tämä tiedosto kertoo aina yhden tehtävän. Tilaajan puolella tehtävä vaihdetaan, kun edellinen erä on arvioitu.
 
@@ -10,19 +10,19 @@ Jos et pysty luomaan haaraa tai avaamaan PR:ää, tai jos Kansallisarkiston liit
 
 ## Tarkista ensin
 
-Aja `git fetch origin` ja `git branch -r`. Katso jokaisesta haarasta, onko siinä kansio `vuosaari-p4b/`:
+Aja `git fetch origin` ja `git branch -r`. Katso jokaisesta haarasta, onko siinä kansio `vuosaari-p6/`:
 
     git ls-tree -r --name-only origin/<haara>
 
-Jos kansio on jo jossakin haarassa, tehtävä on tehty tai kesken. Älä tee sitä uudelleen, vaan vastaa vain: ”P4b on jo tehty, odotan uutta tehtävää.”
+Jos kansio on jo jossakin haarassa, tehtävä on tehty tai kesken. Älä tee sitä uudelleen, vaan vastaa vain: ”P6 on jo tehty, odotan uutta tehtävää.”
 
 ## Asetukset
 
 | Asetus | Arvo |
 |---|---|
-| TALLENNUSPAIKKA | kansio `vuosaari-p4b/` |
+| TALLENNUSPAIKKA | kansio `vuosaari-p6/` |
 | AGENTTI | `mistral` |
-| TYÖPAKETTI | `P4b` |
+| TYÖPAKETTI | `P6` |
 
 ## Tee näin
 
@@ -32,37 +32,34 @@ Jos kansio on jo jossakin haarassa, tehtävä on tehty tai kesken. Älä tee sit
 
 2. Lue muiden haarojen `vuosaari-*/`-kansioista korttien nimet ja lokit. Älä tee korttia sivusta, jolla on jo kortti jossakin haarassa tai joka on ohjeen liitteessä A.
 3. Tee uusi haara mainista. Älä muuta muita haaroja tai muiden kansioita.
-4. Älä aja paketin P4 hakuja uudelleen. Avaa alla olevan taulukon sivut järjestyksessä työkalulla `tuomiokirjat_get_page` ja käytä sarakkeen `page_id` arvoa sellaisenaan. Lue aina myös jatkosivut, kunnes juttu loppuu.
+4. Älä aja paketin P6 hakuja: ne on ajettu valmiiksi. Avaa alla olevan taulukon sivut järjestyksessä työkalulla `tuomiokirjat_get_page` ja käytä sarakkeen `page_id` arvoa sellaisenaan. Lue aina myös jatkosivut, kunnes juttu loppuu.
 5. Päätä jokaisesta rivistä: kortti tai hylkäys. Sarake *Mitä etsiä* on hakutuloksen katkelmasta tehty vihje, ei tieto. Tarkista se sivulta.
 6. Jos osuma on hakemistosivu, etsi varsinainen pöytäkirja ohjeen luvun 4 mukaan. Tee haku vastapuolen nimellä, älä vain samalla nimellä.
-7. Lainaa jokainen juttu alusta tuomioon. Selitä vain se, mikä lukee lainauksessa: kuka vaatii, kuka vastaa ja kuka vain edustaa toista. Jos et ymmärrä virkettä, kirjoita `sisältö epäselvä`.
+7. Lainaa jokainen juttu alusta tuomioon. Selitä vain se, mikä lukee lainauksessa: kuka vaatii, kuka vastaa ja kuka vain edustaa toista. Jos et ymmärrä virkettä, kirjoita `sisältö epäselvä`. Talonnimi (esim. Utbyggas, Borgis, Skata) ei ole ammatti. Rahayksikkö kirjoitetaan niin kuin se on tekstissä (`Dr kmt` = kuparitaaleri, `Dr smt` = hopeataaleri).
 8. Kirjaa lokiin jokainen taulukon rivi numerolla: kortti, hylätty (syy) tai kesken.
-9. Avaa yksi PR mainiin. Älä tee ZIP-pakettia. Ilmoita korttien määrä, kolme lupaavinta tunnistetta ja kesken jääneiden rivien numerot.
+9. Avaa yksi PR mainiin. Älä tee ZIP-pakettia. Laske kortit tiedostoista ja ilmoita sama määrä lokissa ja PR:ssä. Ilmoita myös kolme lupaavinta tunnistetta ja kesken jääneiden rivien numerot.
 
 ## Sivut
 
-Kaikki sivut ovat Kansallisarkiston tuomiokirjoja. Yksikään ei ole liitteessä A. Numero 13 puuttuu tarkoituksella.
+Kaikki sivut ovat Kansallisarkiston tuomiokirjoja. Yksikään ei ole liitteessä A. Merkintä (Raasepori) tarkoittaa Raaseporin tuomiokuntaa, muut ovat Porvoon tuomiokunnasta. Jos sivu ei koske Nordsjötä, sen naapureita tai Johan Forsiusta, hylkää se ja kirjaa syy.
 
 | Nro | Vuosi ja sivu | page_id | fileId | Mitä etsiä |
 |---|---|---|---|---|
-| 1 | 1729 s. 75 (Helsinki) | `QohQIZcBCao99UPKr0tJ` | 5937824455 | Hindrich Forsius ja Johan Forsius (Nordsiö), saatava tai perintö lehtori Brumeruksen jälkeen |
-| 2 | 1730 s. 43–44 (Helsinki) | `-4MnIZcBCao99UPKupbx` | 6282918431 | sama perintöasia, Henric Forsius; jatkosivu `XIMnIZcBCao99UPKvZdm` |
-| 3 | 1732 s. 197–199 (Helsinki) | `6XjDIJcBCao99UPKAZFV` | 5930333120 | sama asia, kahdeksan tynnyriä ruista; jatkosivut `8njDIJcBCao99UPKCJJH` ja `O3jDIJcBCao99UPKA5KC` |
-| 4 | 1725 s. 31–33 (Helsinki) | `u33nIJcBCao99UPKle68` | 5930278990 | ratsumestari Floor ja rusthollin lunastus, mikä rustholli?; jatkosivut `xn3nIJcBCao99UPKlu4H` ja `x33nIJcBCao99UPKlu4O` |
-| 5 | 1722–1723 s. 319–320 | `gZDBIZcBCao99UPKIMGi` | 6402191343 | Forsius ja Backman; P4 hylkäsi huonon tekstin vuoksi, mutta hakemistosivu tai naapurisivu voi selittää jutun |
-| 6 | 1724 s. 26 | `l33mIJcBCao99UPKQ735` | 6401691650 | Johan Forsius, Tohilembi, Vichtis: sama henkilö vai kaima? |
-| 7 | 1726 s. 24 | `sJoBIpcBCao99UPKKoBg` | 6809980256 | hakemistosivu: Otto Floorin ja Johan Forsiuksen sovinto; etsi pöytäkirja |
-| 8 | 1727 s. 215 | `5Y60IZcBCao99UPKoN4T` | 6401639572 | rusthollari Forsius ja rakuuna, saatava |
-| 9 | 1730 s. 204 | `W5HGIZcBCao99UPK7KSM` | 6810034242 | Forsius ja palvelijattaren pesti |
-| 10 | 1730 s. 255 | `O5HGIZcBCao99UPK66S_` | 6810034395 | Forsius valitaan kihlakunnan edustajaksi |
-| 11 | 1731–1740 s. 438 | `uJn8IZcBCao99UPK_d79` | 6042597545 | Nordsiön rustholli, Carsten Backman ja lanko Johan Forsius, kiinnitys tai huudatus |
-| 12 | 1738 s. 796–798 | `0ZTYIZcBCao99UPK32Xf` | 6401986384 | Armfeldt ja Forsius, varsa ja yhteinen saari; jatkosivut `y5TYIZcBCao99UPK2WTR` ja `s5TYIZcBCao99UPK8mi8` |
-| 14 | 1748 s. 296–297 | `nYU8IZcBCao99UPKxlAC` | 6402130770 | Johan Forsiuksen perilliset ja hevosvelka; jatkosivu `MoU8IZcBCao99UPKw1BQ` |
-| 15 | 1753 s. 121 | `tY6xIZcBCao99UPKg2nR` | 6809976574 | Henrick Forsius, Mårten Sigfridsson ja Hans Henricksson, Nord- |
-| 16 | 1755 s. 139 (Helsinki) | `4XjCIJcBCao99UPKkYGf` | 5930407034 | todistaja on palvellut rusthollari Forsiuksella |
-| 17 | 1760–1776 s. 144 | `HodOIZcBCao99UPKU_E2` | 6042092526 | Henric Carsten Forsiuksen lasten holhous |
-| 18 | 1696 s. 56 | `gYD2IJcBCao99UPKBgCZ` | 6809819028 | kappalainen Backman ja paloviina |
-| 19 | 1701 s. 213 | `142oIZcBCao99UPK-CKI` | 6401572841 | hakemistosivu: Gabriel Backman ja Erich Hendersson; pöytäkirja voi olla jo liitteessä A |
-| 20 | 1706 s. 320 | `-ZPTIZcBCao99UPKBoCi` | 6809856603 | hakemistosivu: kappalainen Backmanin paloapu; etsi pöytäkirja (vertaa hakemistosivuun 1707 s. 384, page_id `7ZLOIZcBCao99UPKTMaF`) |
+| 1 | 1704 s. 159 | `942qIZcBCao99UPKwWWJ` | 6809853815 | todistajaluettelo: Ericholt Markusson ”Varsiö skata” ja ratsumies Christer Jacobsson ”Norsiö”; lue myös edellinen sivu `oo2qIZcBCao99UPKv2U7`, josta juttu alkaa |
+| 2 | 1708 s. 399–400 (Raasepori) | `tIU_IZcBCao99UPKh7tr` | 6726194767 | Johan Hindersson Forsius, Tohilambi (Vihti); jatkosivu `FYU_IZcBCao99UPKfLrm`. Onko sama henkilö kuin myöhempi Nordsjön rusthollari? |
+| 3 | 1709 s. 11 (Raasepori) | `A5n4IZcBCao99UPKkjT-` | 6504993430 | sama juttu vuotta myöhemmin |
+| 4 | 1709 s. 216–217 (Raasepori) | `5Jn4IZcBCao99UPKkjMt` | 6504993853 | Johan Hindersson, Tohilambi, ja luutnantti: väkivalta tai panttaus; jatkosivu `HZn4IZcBCao99UPKmjV7` |
+| 5 | 1712 s. 382 (Raasepori) | `EX7pIJcBCao99UPKhjbL` | 6726219445 | ratsumestari Munck ja Tohilambin hevoset; mainitaanko Forsius? |
+| 6 | 1724 s. 16–17 (Raasepori) | `U4yhIZcBCao99UPK3hBp` | 6505056894 | Forsius, Tohilambi: metsä- ja rajariita Sälkisin kanssa; jatkosivut `XoyhIZcBCao99UPK2A8N` ja `kIyhIZcBCao99UPK5hGl`. Kirjaa Forsiuksen titteli |
+| 7 | 1725 s. 907 (Raasepori) | `4IhfIZcBCao99UPKrbsI` | 6505148109 | Tohilambin rusthollari on nyt Niels Larsson; milloin Forsius luopui tilasta? |
+| 8 | 1707 s. 163 | `opLOIZcBCao99UPKSsaY` | 6809884231 | Johan Hindrichson, Tohilambi, haastaa Michel Mårtenssonin |
+| 9 | 1636–1643 s. 93 | `046vIZcBCao99UPK7CsZ` | 6810415670 | Erich Mårtensson ”Norbiöön” ja nuotta; onko kylä Nordsjö? |
+| 10 | 1636–1643 s. 243 | `946vIZcBCao99UPK7SsC` | 6810416567 | Kaldwijken, Erich Staffansson; onko paikka Kallvik? |
+| 11 | 1722–1723 s. 388 | `YJDBIZcBCao99UPKGcAR` | 6402191436 | ”kallwyk” ja kuljetus; onko paikka Kallvik? |
+| 12 | 1727 s. 139 | `2Y60IZcBCao99UPKn968` | 6401639626 | Botbyn nuottakunnat ja Herttoniemen kartanon kalavesi |
+| 13 | 1748 s. 292 | `aIU8IZcBCao99UPKxFCw` | 6402130782 | Borgiksen rusthollin (Mellungsby) perinnönjako; lue jatkosivut |
+| 14 | 1750 s. 71 | `YnvWIJcBCao99UPKu3ey` | 6809914804 | talvitie Botbyn ja Herttoniemen kautta Helsingistä Porvooseen |
+| 15 | 1760 s. 259–260 | `S46xIZcBCao99UPKrXCD` | 6810021960 | sakkoluettelo: Stormbohm (Nordsiö) ja Mellungsbyn rusthollarit, mistä teosta?; jatkosivu `yI6xIZcBCao99UPKqm8u` |
+| 16 | 1678–1683 s. 420 | `SZLMIZcBCao99UPKPnYb` | 7708192104 | Botbyn ratsutilan sukulunastus ja majuri Patkull; tausta Nordsjön naapuritilasta |
 
 Jos kiintiö uhkaa loppua, tallenna valmiit kortit ja loki ja avaa PR niistä.
