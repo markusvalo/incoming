@@ -90,6 +90,8 @@ Tee kortti, jos vähintään yksi ehto täyttyy:
 
 **Jos jutun sisältö on epäselvä**, etsi saman vuoden hakemistosivu: siellä juttu on usein tiivistetty yhteen riviin. Esimerkki: 1708 s. 247:n epäselvä hakkuuasia selviää hakemistosta 1708 s. 319.
 
+**Tarkista sivun tekstin järjestys.** Konelukuteksti voi alkaa aukeaman väärältä puolelta, jolloin jutun tuomio on tekstin alussa ennen itse juttua. Esimerkki: 1661–1696 s. 72. Jos kaksi sivua koskee samoja osapuolia ja samaa asiaa, mainitse toisen sivun tunniste molemmissa korteissa.
+
 **Lue sivun muutkin jutut.** Jos toisessa jutussa on luvun 6 tunnettu nimi, lainaa sekin samalle kortille.
 
 **Yksi kortti sivua kohti.** Jos sama juttu jatkuu seuraaville sivuille, tee yksi kortti jutun ensimmäisestä sivusta ja luettele muut sivut kentässä `jatkosivut`. Jos sivulla on useita aiheeseen kuuluvia juttuja, kirjaa ne samaan korttiin.
@@ -109,7 +111,7 @@ Yksi agentti tekee yhtä pakettia kerrallaan, jotta agentit eivät tee samaa ty�
 - `Rasböl*|Rassböl*|Rasböhl*|Rassböhl*|Raßböl*|Raßböhl*|Rastböl*|Rastböhl*`, ensin vuoteen 1700 (25 osumaa), sitten 1701–1760
 - `Påslar*|Påsslar*|Påßlar*|Poslar*|Postlar*|Porslax*|Porslaks*`
 
-**P3: Henkilöt 1650–1700.**
+**P3: Henkilöt 1650–1700. TEHTY 23.12.2026, älä tee uudelleen.**
 
 - `Reijer*|Reyer*|Räyer*|Räijer*|Reuer* Märt*|Märet*|Märgt*`, 1650–1690, ilman kokoelmarajausta (93 osumaa)
 - `Tafwast*|Tawast* Gabriel*`, `collection: "Porvoon"` ja erikseen `series: "Helsingin"`
@@ -339,7 +341,7 @@ Kirjoita hakulausekkeen `|`-merkki taulukkoon muodossa `\|`. Hylättyihin riitt�
 
 ## Liite A: jo käsitellyt sivut
 
-Tilanne 23.12.2026: 282 sivua 81 niteestä. Mukana ovat korttierät P1 ja P2. Älä tee korttia, jos osuman fileId on listalla tai jos nide (aineistoId) ja sivu täsmäävät. Sivusarake ei ole täydellinen, joten tarkista ensin fileId. Käsitellyn jutun uusi jatkosivu kelpaa kortiksi, jos sitä ei ole listalla.
+Tilanne 23.12.2026: 298 sivua 84 niteestä. Mukana ovat korttierät P1–P3. Älä tee korttia, jos osuman fileId on listalla tai jos nide (aineistoId) ja sivu täsmäävät. Sivusarake ei ole täydellinen, joten tarkista ensin fileId. Käsitellyn jutun uusi jatkosivu kelpaa kortiksi, jos sitä ei ole listalla.
 
 | Vuosi | aineistoId | Käsitellyt fileId:t | Sivuja |
 |---|---|---|---|
@@ -351,19 +353,22 @@ Tilanne 23.12.2026: 282 sivua 81 niteestä. Mukana ovat korttierät P1 ja P2. Ä
 | 1633 | 1575937207 | 8984741100 | 167 |
 | 1634 | 1576008344 | 8984806157 8984806187 | 324, 329 |
 | 1643–1649 | 654583240 | 6810403353 | 194 |
-| 1654–1662 | 654633716 | 6810405316 6810405586 6810405979 6810405703 6810405967 | 94, 184, 315, 223, 311 |
-| 1660–1663 | 2319843847 | 5929555976 5929555985 | 222–223 |
+| 1650–1659 | 2319837802 | 5929562128 5929562682 | 4, 162 |
+| 1654–1662 | 654633716 | 6810405316 6810405586 6810405979 6810405703 6810405967 6810405640 6810405643 | 94, 184, 315, 223, 311, 202–203 |
+| 1660–1663 | 2319843847 | 5929555976 5929555985 5929556561 | 222–223, 205 |
 | 1660–1668 | 650746632 | 6401941019 6401941022 6401939942 | 780–781, 370 |
-| 1664–1666 | 650865172 | 6809722768 6809722876 | 27, 63 |
+| 1661–1696 | 2320333930 | 5930489286 | 72 |
+| 1664–1666 | 650865172 | 6809722768 6809722876 6809723155 6809723119 | 27, 63, 144, 156 |
 | 1664–1673 | 2319848418 | 5929657212 | 507 |
-| 1667–1670 | 650892953 | 6809707192 6809707413 6809706968 | 135, 172, 209 (hakemisto, pöytäkirja löytymättä) |
+| 1667–1670 | 650892953 | 6809707192 6809707413 6809706968 6809706192 6809706432 6809706522 6809706528 | 135, 172, 209 (hakemisto, pöytäkirja löytymättä), 6, 46, 61–62 |
 | 1670–1675 | 650956151 | 6809796803 6809796809 | 312–313 |
 | 1671 | 650944396 | 6809745075 | 25 |
-| 1672–1678 | 651045434 | 6809755818 6809755869 6809755989 6809756004 6809756022 6809756115 6809756148 6809756247 6809756280 6809756283 6809755986 6809756112 6809756259 | 9, 26, 66, 71, 77, 108, 119, 152, 163–164, 65, 107, 156 |
-| 1678–1683 | 651066384 | 7708193181 | 779 |
+| 1672–1678 | 651045434 | 6809755818 6809755869 6809755989 6809756004 6809756022 6809756115 6809756148 6809756247 6809756280 6809756283 6809755986 6809756112 6809756259 6809756514 6809756199 | 9, 26, 66, 71, 77, 108, 119, 152, 163–164, 65, 107, 156, 136, 241 |
+| 1678–1683 | 651066384 | 7708193181 7708192956 | 779, 704 |
 | 1680–1683 | 2319865296 | 5929547743 5929547746 | 160–161 |
 | 1684–1686 | 651141640 | 7946624251 7946624347 7946624794 7946624902 7946625034 7946625085 7946625202 7946625205 7946624242 7946625019 | 119, 151, 300, 336, 380, 397, 436–437, 116, 375 |
 | 1687–1689 | 651208613 | 6401535829 6401536294 6401536297 6401536300 6401536387 6401535106 6401535295 | 8, 58–59, 118, 268, 103, 237 |
+| 1690–1692 | 651275442 | 6809822491 | 85 |
 | 1694 | 651376086 | 6809800197 6809800209 6809800230 6809800239 6809800248 6809800356 6809800455 6809801022 6809801034 | 8, 12, 19, 22, 25, 61, 94, 283, 287 |
 | 1695 | 651421552 | 6401480175 6401480331 6401480652 | 6, 26, 73 |
 | 1696 | 2319885799 | 5929559187 5929559205 5929559295 5929559298 5929559301 | 27, 29–32 |

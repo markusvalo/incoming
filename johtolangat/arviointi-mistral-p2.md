@@ -25,7 +25,7 @@ Tunnisteet, linkit, vuodet ja sivut täsmäävät kaikissa korteissa, ja lainauk
 
 | Kortti | Sisältö | Huomio |
 |---|---|---|
-| KA-6810405703 (1654–1662 s. 223) | Rasbölen Jören Larsson ja lanko Sigfred väijyivät Bertill Matzson Rundhia veitsin kaupungin ja Botbyn välisellä tiellä. Kummallekin sakko. | Kortti ei huomannut saman sivun toista juttua: edesmenneen Gabriel Tafwastin perilliset vastaan tullimies Jöran Larsson panttimaasta. Se voi liittyä kortteihin SRC-056 ja SRC-057. |
+| KA-6810405703 (1654–1662 s. 223) | Rasbölen Jören Larsson ja lanko Sigfred väijyivät Bertill Matzson Rundhia veitsin kaupungin ja Botbyn välisellä tiellä. Kummallekin sakko. | Kortti ei huomannut saman sivun toista juttua: edesmenneen Gabriel Tafwastin perilliset vastaan tullimies Jöran Larsson panttimaasta. P3:n tarkistuksessa selvisi, että kiista koskee Gammelgårdia, ei Vuosaarta. |
 | KA-6809707192 (1667–1670 s. 172) | Renki Hendrich Abrahamsson otti pestirahan Märta Reijerin lampuodilta Hendrich Classonilta mutta siirtyi muualle. | Classon voi olla SRC-062:n Hindrich Larsson, jonka 18 vuotta alkoivat noin 1668 (oletus, tarkistettava kuvasta). |
 | KA-6809707413 (1667–1670 s. 209) | Hakemistorivi: ”hendrich Ehrsons i Rassböhle” sato takavarikkoon. | Pöytäkirjaa ei löytynyt minunkaan haullani. Voi olla sama lampuoti (oletus). |
 | KA-6809756112 (1672–1678 s. 107) | Brijtha Andersdotter, Rasböle, salavuoteus Erich Erichssonin (Staffansby) kanssa. | |
