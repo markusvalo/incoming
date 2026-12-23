@@ -117,13 +117,15 @@ Yksi agentti tekee yhtä pakettia kerrallaan, jotta agentit eivät tee samaa ty�
 - `Tafwast*|Tawast* Gabriel*`, `collection: "Porvoon"` ja erikseen `series: "Helsingin"`
 - omat haut: Anders Utter, Andreas Nycopensis, Adam Johan Bönck, Johan Greck
 
-**P4: Henkilöt 1685–1760.**
+**P4: Henkilöt 1685–1760. TEHTY 23.12.2026, älä tee uudelleen.** Avaamatta jääneet osumat ovat paketissa P4b.
 
 - `Stormbohm*|Stormbom*|Strombohm*|Stormboom*`, `collection: "Porvoon"` (37 osumaa)
 - `Forsius*|Forssius*|Forsii*|Forssii*|Torsius*`, `collection: "Porvoon"`, 1720–1760 (81 osumaa)
 - `Backman*|Bäckman* Nor*|Nord*|Rasb*|Rassb*|Mellung* Capel*|Cappel*|Corporal*|Rusth*`, `collection: "Porvoon"`, 1685–1745 (47 osumaa). Pelkkä `Backman*` antaa yli 600 osumaa, joten älä käytä sitä yksin.
 - `Stormbohm*|Stormbom*|Forsius*|Forssius*|Floor*`, `series: "Helsingin"`, 1715–1760 (97 osumaa)
 - `Wallberg*|Wahlberg* Styck*|Rusth*|Rasb*|Rassb*`, `collection: "Porvoon"`, 1745–1760 (24 osumaa)
+
+**P4b: P4:n avaamattomat sivut.** Ei hakuja: luettelo sivuista on tiedostossa `johtolangat/seuraava.md`, kun paketti on vuorossa.
 
 **P5: Riksarkivetin koe-erä.** Märta Reijer ja Johan Greck, Gabriel Tafwast, Otto Floor, Johan Stormbom, Carsten Backman. Katso luvun 3 rajoitukset.
 
@@ -341,7 +343,7 @@ Kirjoita hakulausekkeen `|`-merkki taulukkoon muodossa `\|`. Hylättyihin riitt�
 
 ## Liite A: jo käsitellyt sivut
 
-Tilanne 23.12.2026: 298 sivua 84 niteestä. Mukana ovat korttierät P1–P3. Älä tee korttia, jos osuman fileId on listalla tai jos nide (aineistoId) ja sivu täsmäävät. Sivusarake ei ole täydellinen, joten tarkista ensin fileId. Käsitellyn jutun uusi jatkosivu kelpaa kortiksi, jos sitä ei ole listalla.
+Tilanne 23.12.2026: 304 sivua 84 niteestä. Mukana ovat korttierät P1–P4. Älä tee korttia, jos osuman fileId on listalla tai jos nide (aineistoId) ja sivu täsmäävät. Sivusarake ei ole täydellinen, joten tarkista ensin fileId. Käsitellyn jutun uusi jatkosivu kelpaa kortiksi, jos sitä ei ole listalla.
 
 | Vuosi | aineistoId | Käsitellyt fileId:t | Sivuja |
 |---|---|---|---|
@@ -386,7 +388,7 @@ Tilanne 23.12.2026: 298 sivua 84 niteestä. Mukana ovat korttierät P1–P3. Äl
 | 1705 | 657552200 | 6504940094 6504940097 | 275–276 |
 | 1705 | 651779069 | 6402399676 | 291 |
 | 1706 | 651800748 | 6809856246 | 201 |
-| 1707 | 651825921 | 6809884498 | 252 |
+| 1707 | 651825921 | 6809884498 6809884759 | 252, 339 (luettelo) |
 | 1708 | 651854787 | 6402389770 6402389773 6402389785 6402390106 6402390277 6402390295 6402390361 6402390364 6402389884 6402390301 6402389929 6402389764 | 189, 197–201, 230, 239, 231–232, 247, 319 |
 | 1711 | 651959277 | 6401626332 | 166 |
 | 1711 | 657756544 | 6726216375 | 257 |
@@ -401,11 +403,11 @@ Tilanne 23.12.2026: 298 sivua 84 niteestä. Mukana ovat korttierät P1–P3. Äl
 | 1730 | 652508056 | 6810034251 6810034254 | 207–208 |
 | 1731 | 652528061 | 6810046136 6810047534 6810047561 6810047723 | 50–52, 516, 525, 579 |
 | 1731–1740 | 654257421 | 6042598203 6042598206 | 127–128 |
-| 1733 | 652613450 | 6810101698 | 300 |
+| 1733 | 652613450 | 6810101698 6810101659 6810102373 6810102376 | 300, 287, 525–526 |
 | 1735 | 2320417576 | 5930319303 | 173 |
 | 1735 | 652727311 | 6810142629 6810142632 6810143712 6810143715 | 41–42, 402–403 |
 | 1736 | 652785708 | 6402089985 6402093994 | 229–232 |
-| 1737 | 652842489 | 6810177691 | 830 |
+| 1737 | 652842489 | 6810177691 6810177058 6810177061 | 830, 619–620 |
 | 1738 | 2319944159 | 6286888289 | 57 |
 | 1739 | 652975678 | 6810260998 6810262078 6810262081 6810262084 | 725–727, 1085–1087 |
 | 1741 | 653207676 | 6810205782 | 203 |
