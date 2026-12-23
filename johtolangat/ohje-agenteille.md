@@ -127,7 +127,7 @@ Yksi agentti tekee yhtä pakettia kerrallaan, jotta agentit eivät tee samaa ty�
 
 **P4b: P4:n avaamattomat sivut. TEHTY 23.12.2026, älä tee uudelleen.**
 
-**P5: Riksarkivetin koe-erä.** Märta Reijer ja Johan Greck, Gabriel Tafwast, Otto Floor, Johan Stormbom, Carsten Backman. Katso luvun 3 rajoitukset.
+**P5: Riksarkivetin koe-erä. TEHTY 23.12.2026, älä tee uudelleen.** Tulos: 2 korttia, `RA-SE_RA_1112.1_B_311-148` ja `RA-SE_RA_1112.3_1_44-39`. Märta Reijer ja Johan Greck, Gabriel Tafwast, Otto Floor, Johan Stormbom, Carsten Backman. Katso luvun 3 rajoitukset.
 
 **P6: Paikannimet ja naapurit. TEHTY 23.12.2026, älä tee uudelleen.** (`collection: "Porvoon"`)
 
